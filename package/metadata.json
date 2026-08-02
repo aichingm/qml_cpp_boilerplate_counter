@@ -1,0 +1,20 @@
+{
+  "KPlugin": {
+    "Id": "site.someones.qml_cpp_boilerplate_counter",
+    "Name": "Counter Boilerplate",
+    "Description": "Boilerplate project using qml as frontend and cpp as the backend",
+    "Version": "1.0",
+    "Icon": "applications-system",
+    "Authors": [
+      {
+        "Name": "Mario Aichinger",
+        "Email": "aichingm@gmail.com"
+      }
+    ],
+    "License": "LGPL-2.1+",
+    "Website": "https://github.com/aichingm/qml_cpp_boilerplate_counter"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-NotificationArea": "true"
+}

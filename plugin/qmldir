@@ -1,0 +1,2 @@
+module site.someones.qml_cpp_boilerplate_counter
+plugin counterplugin
