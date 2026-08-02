@@ -12,7 +12,7 @@ init-global: clean
 	{ cd build && cmake .. -DCMAKE_INSTALL_PREFIX=/usr; }
 
 build:
-	{ cd build && make; }
+	{ cd build && make && cp compile_commands.json ..; }
 
 install:
 	{ cd build && make install; }
